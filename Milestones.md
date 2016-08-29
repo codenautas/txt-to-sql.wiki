@@ -38,11 +38,14 @@ Alcance:
         6. MS-SQL
     5. el encoding. Opciones UTF8 y ANSI (predeterminado: lo deducido)
     6. encolumnar las comas en los insert (predeterminado: false)
-4. Debe mostrar los campos deducidos con una tabla de cuatro columnas
+4. Debe mostrar los campos deducidos con una tabla de cuatro columnas donde en cada fila habrá datos para un campo:
     1. el nombre del campo deducido (sin los delimitadores)
     2. el tipo de campo deducido según la base de datos elegida
     3. checkbox que dice si el campo forma parte de la pk
     4. checkbox que indica si hay valores nulos
+    5. la máxima longitud del campo (tal como se necesitan para especificar el tipo `VARCHAR` o `NUMBER`)
+    6. la máxima cantidad de decimales (para los campos numéricos no enteros)
+    7. checkbox indicando si es numérico y contiene algún dato de precisión científica
 5. Para textos usa varchar con la longitud que corresponda (o varchar2 si es oracle)
 6. Para números usa integer o bigint si caben (como se llamen en cada motor) o si tienen coma numeric o decimal con la precisión que corresponda. Salvo que estén en notación científica en cuyo caso van como double precisión. 
 7. Detecta los siguientes errores:
