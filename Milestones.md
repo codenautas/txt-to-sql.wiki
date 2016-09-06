@@ -38,7 +38,7 @@ Alcance:
         6. MS-SQL
     5. el encoding. Opciones UTF8 y ANSI (predeterminado: lo deducido)
     6. encolumnar las comas en los insert (predeterminado: false)
-4. Debe mostrar los campos deducidos con una tabla de cuatro columnas donde en cada fila habrá datos para un campo:
+4. Debe mostrar los campos deducidos con una tabla de siete columnas donde en cada fila habrá datos para un campo:
     1. el nombre del campo deducido (sin los delimitadores)
     2. el tipo de campo deducido según la base de datos elegida
     3. checkbox que dice si el campo forma parte de la pk
